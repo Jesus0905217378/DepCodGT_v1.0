@@ -1,0 +1,104 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #1e1e2f;
+    color: white;
+    padding: 20px;
+    margin: 0;
+}
+
+/* Título */
+h1 {
+    text-align: center;
+    color: #4CAF50;
+}
+
+/* Área de código */
+textarea {
+    width: 100%;
+    background: #2e2e3e;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-family: Consolas, monospace;
+    font-size: 14px;
+    border-radius: 5px;
+}
+
+/* Botón */
+button {
+    background: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #45a049;
+}
+
+/* TABLA MODO OSCURO */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: #2e2e3e;
+}
+
+/* Encabezados */
+th {
+    background: #4CAF50;
+    color: white;
+    padding: 10px;
+}
+
+/* Celdas */
+td {
+    padding: 8px;
+    border: 1px solid #444;
+    color: #ffffff;
+}
+
+/* Filas alternas */
+tr:nth-child(even) {
+    background: #3a3a4f;
+}
+
+/* Hover */
+tr:hover {
+    background: #505070;
+}
+
+/* Sección títulos */
+h2 {
+    margin-top: 30px;
+}
+
+/* Resaltar tipo de token */
+td:first-child {
+    font-weight: bold;
+    color: #4CAF50;
+    /*#4CAF50 verde*/
+}
+
+/* Errores */
+.tipo-error {
+    color: red !important;
+    font-weight: bold;
+}
+.error {
+    background-color: #141414 !important;
+    color: white;
+    font-weight: bold;
+    /*#ff4d4d escarlata*/
+}
+
+.node {
+    padding: 5px;
+    border: 1px solid #4CAF50;
+    border-radius: 5px;
+    background: #2e2e3e;
+    color: white;
+    font-size: 12px;
+}
